@@ -1,1 +1,1 @@
-print("VVCE MYSURU")
+print("VVCE MYSURU.")
